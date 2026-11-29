@@ -8,7 +8,7 @@
 
 | スクリプト | 確かめること | 記事 |
 |---|---|---|
-| [allowedtools/repro_tools_flag.py](allowedtools/repro_tools_flag.py) | `--allowedTools Read` だけでは Bash を止められない。絞るのは `--tools` | 準備中 |
+| [allowedtools/repro_tools_flag.py](allowedtools/repro_tools_flag.py) | `--allowedTools Read` だけでは Bash を止められない。絞るのは `--tools` | [--allowedTools Read だけでは Bash を止められない](https://zenn.dev/usagit/articles/94fb79c404dfe6) |
 | [sigint-exit-code/repro_interrupt.py](sigint-exit-code/repro_interrupt.py) | SIGINT で止めた `claude -p` は終了コード 0 を返す。SIGTERM は 143 | [SIGINT で止めた claude -p は終了コード 0 を返す](https://zenn.dev/usagit/articles/40e16633e9f62f) |
 | [env-scrub/repro_env_scrub.py](env-scrub/repro_env_scrub.py) | `CLAUDE_CODE_SUBPROCESS_ENV_SCRUB=1` は、モデルの Bash から名前が `_TOKEN` で終わる変数を消す | 準備中 |
 | [mcp-disallowed/repro_mcp_disallow.py](mcp-disallowed/repro_mcp_disallow.py) | `--disallowedTools "mcp__*"` で道具を隠しても、MCP のサーバーは起動する | 準備中 |
